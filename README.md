@@ -57,7 +57,7 @@ and 5173 must be available.
 Clone the repository and install its dependencies:
 
 ```sh
-git clone https://github.com/hauntedfail/Doge.git
+git clone https://github.com/SIDECHANNEL1/Doge.git
 cd Doge
 npm ci
 ```
